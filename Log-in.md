@@ -1,4 +1,4 @@
-# Navigate and log in using specific email address.
+# Navigate and log in using an email address.
 
 
 
