@@ -10,4 +10,4 @@
 
 4\. Click "Sign In"
 
-![](images\login2.png)
+![Click "Sign In"](https://github.com/sprintstars/hummingbird/blob/master/public/images/wiki-images/login2.png)
