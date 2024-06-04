@@ -4,7 +4,7 @@
 
 2\. Click the "[email](mailto:you@example.com)" field.
 
-![](images\login1.png)
+![[images\login1.png]]
 
 3\. Type in your email address and your password.
 
